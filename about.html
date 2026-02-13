@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Accente Group, Inc.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="Images/accente_group_transparent.png" alt="Accente Group Logo"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="material-icons" onclick="hideMenu()">close</i>
+                <ul>
+                    <li><a href="projects.html">PROJECTS</a></li>
+                    <li><a href="properties.html">PROPERTIES</a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="material-icons" onclick="showMenu()">menu</i>
+        </nav>
+        <h1>About Us</h1>
+    </section>
+
+    <!-- About Content -->
+    <section class="about-cont">
+        <div class="row">
+            <div class="about-cont-col">
+                <h1 id="mission">Mission</h1>
+                <p>Consistently providing the ultimate hotel guest experience for every single guest, every single time.</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="about-cont-col">
+                <h1 id="principles">Principles</h1>
+                <p>At accente group, we pride ourselves in various sectors, including hotel management, new hotel development, hotel acquisition, mix-use development, retail centers, land development. Our team looks at potential projects with critical due diligence, project feasibility and risk assessment all through a streamlined decision process. We professionally manage the design negotiation and construction of projects.</p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="about-cont-col">
+                <h1 id="vision">Vision</h1>
+                <p>We energize our hotels with an inspired vision: to create the highest quality experience available for our hotel guests. We listen, we work ethically, and we exceed expectations. The end result is a business that creates highly satisfied guest experiences and valuable returns on investment. We accomplish this by hiring a team we believe in. We provide them with the tools to exceed guest expectations, and grow within accente group, Inc.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="copyright">
+        <div class="line-container">
+            <div class="line"></div>
+        </div>
+        <div class="copyright-content">
+            <p>Copyright &copy; <span id="currentYear"></span>. Accente Group, Inc. All Rights Reserved. Designed by Accente Group, Inc.</p>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+        });
+
+        var navLinks = document.getElementById("navLinks");
+        function showMenu() { navLinks.style.right = "0"; }
+        function hideMenu() { navLinks.style.right = "-200px"; }
+    </script>
+</body>
+</html>

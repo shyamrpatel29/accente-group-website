@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Accente Group, Inc.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="Images/accente_group_transparent.png" alt="Accente Group Logo"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="material-icons" onclick="hideMenu()">close</i>
+                <ul>
+                    <li><a href="projects.html">PROJECTS</a></li>
+                    <li><a href="properties.html">PROPERTIES</a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="material-icons" onclick="showMenu()">menu</i>
+        </nav>
+        <h1>Services</h1>
+    </section>
+
+    <!-- Operations Management -->
+    <section class="services-cont" id="operations">
+        <div class="row">
+            <div class="services-row">
+                <h1>Operations Management</h1>
+                <p>We focus on what we do best: Operations Management Services. From a management perspective, accente group, Inc. is always pushing the envelope of how we can operate our hotels more efficiently and effectively. We are always forward thinking, and people-focused. A perfect recipe for success in this industry.</p>
+                <p>Market Intelligence. Marketing and sales? No sweat. At accente group, Inc. we implement marketing and sales strategies that achieve results. Cookie cutter campaigns? No way. We conduct detailed market analysis to ensure we are on target with our initiatives.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Development -->
+    <section class="services-cont" id="project_dev">
+        <div class="row">
+            <div class="services-row">
+                <h1>Project Development</h1>
+                <p>accente group, Inc. is not an &ldquo;assembly line&rdquo; developer. We develop our hotels a few at a time to ensure exceptional attention is provided to each property. Each one of our hotel properties is uniquely tailored to its surroundings. Considerable market analysis is conducted internally as well as by reputable independent feasibility consultants before we proceed with a project.</p>
+                <p>Perfect Communication. From design to FF&amp;E installation, communication is the glue that holds our projects together. accente group, Inc. is committed to monitoring the development every step of the way, assuring the project meets our quality standards and budget.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="copyright">
+        <div class="line-container">
+            <div class="line"></div>
+        </div>
+        <div class="copyright-content">
+            <p>Copyright &copy; <span id="currentYear"></span>. Accente Group, Inc. All Rights Reserved. Designed by Accente Group, Inc.</p>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+        });
+
+        var navLinks = document.getElementById("navLinks");
+        function showMenu() { navLinks.style.right = "0"; }
+        function hideMenu() { navLinks.style.right = "-200px"; }
+    </script>
+</body>
+</html>

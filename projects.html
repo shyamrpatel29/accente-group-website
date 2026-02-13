@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Accente Group, Inc.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+</head>
+<body>
+    <section class="sub-header">
+        <nav>
+            <a href="index.html"><img src="Images/accente_group_transparent.png" alt="Accente Group Logo"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="material-icons" onclick="hideMenu()">close</i>
+                <ul>
+                    <li><a href="projects.html">PROJECTS</a></li>
+                    <li><a href="properties.html">PROPERTIES</a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="material-icons" onclick="showMenu()">menu</i>
+        </nav>
+        <h1>Projects</h1>
+    </section>
+
+    <!-- Clemson Towncenter -->
+    <section class="project-cont" id="clemson_towncenter">
+        <div class="row">
+            <div class="project-col">
+                <h1>Clemson Towncenter</h1>
+                <h2>*COMPLETED*</h2>
+                <p>Located right on S.C. HWY 93, the newly completed Clemson Towncenter project sits on 8 acres of prime land in Clemson. This project sits a short 5 min drive to Clemson University, walking distance to Clemson Elementary School and many nice neighborhoods.</p>
+                <a href="" class="hero-btn">EXPLORE NOW</a>
+            </div>
+            <div class="project-col">
+                <img src="Images/5-29-14 CLEMSON TOWN CENTER.jpg" alt="Clemson Towncenter">
+            </div>
+        </div>
+    </section>
+
+    <!-- Home2 Suites Simpsonville -->
+    <section class="project-cont" id="home2">
+        <div class="row">
+            <div class="project-col">
+                <img src="Images/home2 prototype.jpeg" alt="Home2 Suites Simpsonville">
+            </div>
+            <div class="project-col">
+                <h1>Home2 Suites Simpsonville</h1>
+                <h2>*COMING SOON*</h2>
+                <p>Located right off of I-385 on Fairview Road (Exit 27), this 95 room Home2 Suites is situated in a great location just minutes away from Downtown Greenville, Donaldson Center, Greenville Spartanburg International Airport, and many major industries: ZF Transmissions, AVX, KEMET, Michelin, BMW, Yanfeng, Fluor, Sealed Air, Walmart Distribution, GE, TD Bank, BP, Duke Energy.</p>
+                <a href="" class="hero-btn">EXPLORE NOW</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="copyright">
+        <div class="line-container">
+            <div class="line"></div>
+        </div>
+        <div class="copyright-content">
+            <p>Copyright &copy; <span id="currentYear"></span>. Accente Group, Inc. All Rights Reserved. Designed by Accente Group, Inc.</p>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+        });
+
+        var navLinks = document.getElementById("navLinks");
+        function showMenu() { navLinks.style.right = "0"; }
+        function hideMenu() { navLinks.style.right = "-200px"; }
+    </script>
+</body>
+</html>
