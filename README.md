@@ -1,5 +1,7 @@
 # Accente Group — Company Website
 
+🔗 **Live Site:** https://shyamrpatel29.github.io/accente-group-website/
+
 A multi-page responsive website built for **Accente Group, Inc.**, a hotel management and real estate development company based in the Upstate South Carolina region. This site was designed and hand-coded from scratch using **HTML, CSS, and JavaScript** — no frameworks, no templates, no AI-assisted code generation.
 
 ## About the Project
